@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Ultimate Portfolio</title>
+  <meta name="description" content="A mind-blowing portfolio that showcases all my work." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/img/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <meta property="og:title" content="Projects — Ultimate Portfolio" />
+  <meta property="og:description" content="A mind-blowing portfolio that showcases all my work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/thumb-01.png" />
+  <meta name="theme-color" content="#3b82f6" />
+  <script defer src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="assets/js/dummy-data.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Person", "name": "Suraj Gariya", "url": "https://example.com", "sameAs": ["https://github.com/yourname", "https://www.linkedin.com/in/yourname/"], "headline": "Designer \u2022 Developer \u2022 Maker", "description": "A mind-blowing portfolio that showcases all my work.", "knowsAbout": ["web design", "frontend", "ui/ux", "branding", "javascript"], "dateCreated": "2025-08-25T18:51:41Z"}
+  </script>
+</head>
+
+<body data-theme="ocean">
+<a href="#content" class="skip">Skip to content</a>
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="index.html">UP<span class="small">/suraj-portfolio</span></a>
+    <nav class="links">
+      <a href="projects.html">Projects</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="playground.html">Playground</a>
+      <a href="contact.html" class="btn btn-primary">Contact</a>
+      <button id="search-open" class="btn btn-ghost btn-icon" title="Search (/)" aria-label="Open search"><i data-lucide="search"></i><span class="small">/</span></button>
+      <div style="position:relative;">
+        <button id="theme-toggle" class="btn btn-ghost btn-icon" aria-haspopup="menu" aria-expanded="false" title="Theme">
+          <i data-lucide="palette"></i>
+        </button>
+        <div id="theme-menu" class="hidden" role="menu" style="position:absolute; right:0; top:48px; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:8px; box-shadow:var(--shadow-2);">
+          <button class="btn btn-ghost" data-theme-choice="ocean">Ocean</button>
+          <button class="btn btn-ghost" data-theme-choice="sunset">Sunset</button>
+          <button class="btn btn-ghost" data-theme-choice="forest">Forest</button>
+          <button class="btn btn-ghost" data-theme-choice="midnight">Midnight</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div id="search-overlay" class="search-overlay" aria-hidden="true">
+  <div class="search-panel">
+    <div class="flex items-center justify-between">
+      <input id="global-search" placeholder="Search projects & posts… (type to search, Esc to close)" autocomplete="off" />
+      <button id="search-close" class="btn btn-ghost btn-icon" title="Close"><i data-lucide="x"></i></button>
+    </div>
+    <div id="search-results" class="search-results"></div>
+  </div>
+</div>
+<main id="content">
+
+<section class="container section">
+  <div class="hd"><h1>Projects</h1></div>
+  <div id="project-filters" class="flex gap-12 wrap mb-20"></div>
+  <div id="projects-grid" class="grid cols-3"></div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container grid cols-3">
+    <div class="col">
+      <h4>Ultimate Portfolio</h4>
+      <p class="small">A bold, multi-page template with themes, offline support, and delightful details.</p>
+      <div class="mt-10">
+        <a class="tag" href="mailto:surajgariya00@gmail.com"><i data-lucide="mail"></i> surajgariya00@gmail.com</a>
+        <a class="tag" href="#"><i data-lucide="github"></i> GitHub</a>
+        <a class="tag" href="#"><i data-lucide="linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+    <div class="col">
+      <h4>Explore</h4>
+      <p><a href="projects.html">Projects</a> • <a href="services.html">Services</a> • <a href="blog.html">Blog</a></p>
+      <p><a href="about.html">About</a> • <a href="resume.html">Resume</a> • <a href="gallery.html">Gallery</a></p>
+    </div>
+    <div class="col">
+      <h4>Made with ❤️</h4>
+      <p class="small">This site is a static template. Replace the dummy data in <code>assets/js/dummy-data.js</code> with your own.</p>
+    </div>
+  </div>
+  <div class="container small mt-20">© <span id="year"></span> Suraj Gariya — All rights reserved.</div>
+</footer>
+</body>
+</html>
